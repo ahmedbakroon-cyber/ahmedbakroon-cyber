@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/ahmedbakroon-cyber/pos-for-you"><img src="https://raw.githubusercontent.com/ahmedbakroon-cyber/pos-for-you/main/images/banner.jpg" alt="POS For You, my main project" width="100%"></a></p>
+
 # Ahmed Bakroon
 
 Software Engineering student at Fatih Sultan Mehmet Vakıf University, Istanbul.
@@ -12,11 +14,18 @@ I build web, Android and Python software, and I am looking for an internship.
 | [WA Business Auto Save](https://github.com/ahmedbakroon-cyber/whatsapp-auto-save) | Saves new WhatsApp Business customers as contacts | Kotlin, Android |
 | [Crypto Market Scanners](https://github.com/ahmedbakroon-cyber/crypto-market-scanners) | Finds coins moving apart from Bitcoin, and coins in a price channel | Python, pandas, NumPy, ccxt |
 | [LightSolo](https://github.com/ahmedbakroon-cyber/lightsolo) | Educational Bitcoin solo miner that talks directly to the network | Python, Swift |
-| [Cinema Advisor](https://github.com/ahmedbakroon-cyber/cinema-advisor) | Movie recommendations using cosine similarity and hand-written heaps | Java, Swing |
-| [Drop Number Game](https://github.com/ahmedbakroon-cyber/drop-number-game) | Number-merging game on a linked-list grid | Java, Swing |
 
 The source code is private, so each repository is a project page. I am happy to walk through the code in an interview.
 
 I use AI coding tools (Claude Code and Codex) in my work.
+
+## Tools I work with
+
+| Area | Tools |
+|---|---|
+| Web | TypeScript, React, Node.js, Express, PostgreSQL |
+| Mobile and desktop | Kotlin, Android, Electron, Swift |
+| Data | Python, pandas, NumPy |
+| Quality | Vitest, JUnit, GitHub Actions, Docker |
 
 **Languages:** Arabic, English, Turkish
