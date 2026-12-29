@@ -10,7 +10,7 @@ I build web, Android and Python software, and I am looking for an internship.
 | Project | What it does | Built with |
 |---|---|---|
 | [POS For You](https://github.com/ahmedbakroon-cyber/pos-for-you) · [live site](https://posforyou.me/en/) | Point of sale for cafés and restaurants: cashier, kitchen screen, QR menu, stock and reports | TypeScript, React, Express, PostgreSQL, Electron |
-| [SIM Bridge](https://github.com/ahmedbakroon-cyber/simbridge) | Answer the SMS and calls of an Android phone from Telegram | Kotlin, Android, Telegram Bot API |
+| [SIM Bridge](https://github.com/ahmedbakroon-cyber/simbridge) | Get SMS and call alerts from an Android phone in Telegram, then reply, reject or start calls | Kotlin, Android, Telegram Bot API |
 | [WA Business Auto Save](https://github.com/ahmedbakroon-cyber/whatsapp-auto-save) | Saves new WhatsApp Business customers as contacts | Kotlin, Android |
 | [Crypto Market Scanners](https://github.com/ahmedbakroon-cyber/crypto-market-scanners) | Finds coins moving apart from Bitcoin, and coins in a price channel | Python, pandas, NumPy, ccxt |
 | [LightSolo](https://github.com/ahmedbakroon-cyber/lightsolo) | Educational Bitcoin solo miner that talks directly to the network | Python, Swift |
